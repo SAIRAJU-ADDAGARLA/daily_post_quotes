@@ -1,0 +1,160 @@
+{
+  "run_date": "2026-12-26",
+  "batch_count": 7,
+  "daily_posts": [
+    {
+      "post_id": "2026-12-26-01",
+      "trend_topic": "Boxing Day Test Cricket Day 1",
+      "quote_text": "Rain shortens the day, never the series; champions protect their wicket when conditions turn gray.",
+      "emotional_tone": "Steadfast grit",
+      "typography_style": "Bold condensed sans-serif",
+      "background_style": "Moody overcast stadium turf photography with fine film grain",
+      "color_palette": {
+        "bg": "#1B2A24",
+        "text": "#F4F6F2",
+        "accent": "#D4A359"
+      },
+      "visual_composition": "Bottom-third caption bar over atmospheric negative space",
+      "music_track": "Bitter Sweet Symphony",
+      "music_artist": "The Verve",
+      "caption": "Rain cut Day 1 short in Melbourne, yet the real contest belongs to whoever stays patient under heavy skies. Save this for the stretches where progress feels slow.",
+      "hashtags": "#Motivation #Mindset #DailyQuotes #BoxingDayTest #TestCricket #SportsWisdom #GritAndPatience #EditorialDesign #MoodyAesthetic #FilmGrainVisuals",
+      "image_prompt": "4:5 vertical editorial photograph of an overcast cricket stadium pitch after light rain, lush deep green outfield fading into mist, moody atmospheric lighting, fine 35mm film grain, rich shadow depth with primary palette dark forest charcoal #1B2A24, crisp off-white #F4F6F2, and warm brass accent #D4A359. Upper two-thirds remain clean open mist negative space; bottom-third features a solid subtle translucent dark bar (#1B2A24) with sharp bold condensed sans-serif typography centered in #F4F6F2 accented by a thin #D4A359 horizontal rule, reading \"Rain shortens the day, never the series; champions protect their wicket when conditions turn gray.\"",
+      "image_prompt_text_free": "4:5 vertical editorial photograph of an overcast cricket stadium pitch after light rain, deep forest charcoal shadows #1B2A24, misty outfield fading into soft storm clouds, warm subtle brass stadium rim light #D4A359, fine 35mm film grain, generous clean negative space in the bottom third reserved for text overlay, no text, no watermark, no logos.",
+      "aspect_ratio": "4:5",
+      "status": "READY_FOR_RENDER"
+    },
+    {
+      "post_id": "2026-12-26-02",
+      "trend_topic": "Titan Passing North of Saturn",
+      "quote_text": "Above December’s noisy countdown, a silent moon slips past ringed light without asking to be seen.",
+      "emotional_tone": "Celestial awe",
+      "typography_style": "Editorial high-contrast serif",
+      "background_style": "Deep midnight cosmos gradient with subtle radial glow",
+      "color_palette": {
+        "bg": "#0B1026",
+        "text": "#ECEEF8",
+        "accent": "#7FA8FF"
+      },
+      "visual_composition": "Radial focal glow centered around tiny ringed sphere",
+      "music_track": "Saturn",
+      "music_artist": "Sleeping at Last",
+      "caption": "Tonight Titan glides just north of Saturn’s narrow rings while the rest of us rush toward January. Share this with someone who remembers to look up.",
+      "hashtags": "#Perspective #Inspiration #LifeQuotes #TitanMoon #SaturnRings #AstronomyLovers #NightSkyWatch #CosmicAesthetic #MinimalPoetry #DarkAcademiaVibes",
+      "image_prompt": "9:16 vertical minimalist astronomical art poster, deep midnight indigo gradient #0B1026 transitioning softly toward a muted radial periwinkle glow #7FA8FF in the upper center framing a delicate, razor-thin nearly edge-on Saturn and tiny golden pinpoint moon Titan. Generous dark negative space below for clean centered editorial high-contrast serif typography in crisp ice white #ECEEF8 reading \"Above December’s noisy countdown, a silent moon slips past ringed light without asking to be seen.\"",
+      "image_prompt_text_free": "9:16 vertical minimalist astronomical illustration, deep midnight indigo space gradient #0B1026 with a delicate radial periwinkle starlight glow #7FA8FF around a tiny nearly edge-on ringed planet Saturn and faint pinpoint moon Titan floating in the upper third, crisp ice-white micro-stars #ECEEF8, vast uncluttered negative space across the lower two-thirds for text overlay, no text, no letters, no watermark.",
+      "aspect_ratio": "9:16",
+      "status": "READY_FOR_RENDER"
+    },
+    {
+      "post_id": "2026-12-26-03",
+      "trend_topic": "Late-December Winter Snowfall Travel Pause",
+      "quote_text": "When snow cancels every rush on your calendar, you finally meet the hours you usually outrun.",
+      "emotional_tone": "Reflective stillness",
+      "typography_style": "Soft humanist serif with wide tracking",
+      "background_style": "Minimalist frosted linen paper texture with soft snow shadow play",
+      "color_palette": {
+        "bg": "#E8EEF2",
+        "text": "#1C2933",
+        "accent": "#5E7C8F"
+      },
+      "visual_composition": "Polaroid inset frame with generous lower caption margin",
+      "music_track": "Holocene",
+      "music_artist": "Bon Iver",
+      "caption": "Heavy late-December snow paused flights and highways from Kashmir to Minnesota—a quiet reminder that stillness is not wasted time. What unscheduled hour meant the most to you this year?",
+      "hashtags": "#SlowLiving #Reflection #QuotesDaily #WinterSnowfall #SeasonalReset #MindfulPauses #QuietMoments #PaperTextureArt #PolaroidAesthetic #SoftMinimalism",
+      "image_prompt": "4:5 vertical minimalist graphic design featuring a frosted pale blue-gray linen paper background #E8EEF2 with soft diffused window-pane shadow play. Centered slightly high is a clean Polaroid inset photo of fresh untouched winter snow coating quiet pine branches in muted steel-blue tones #5E7C8F. Generous crisp lower margin contains widely tracked soft humanist serif typography in deep slate #1C2933 reading \"When snow cancels every rush on your calendar, you finally meet the hours you usually outrun.\"",
+      "image_prompt_text_free": "4:5 vertical minimalist still-life layout, frosted pale blue-gray linen paper backdrop #E8EEF2 with subtle diffused winter sunlight shadows, single clean Polaroid-style instant photo frame centered slightly above midpoint showing tranquil fresh snow resting on quiet evergreen branches in muted slate-blue #5E7C8F and charcoal shadows #1C2933, wide clean empty margin below the inset frame for text overlay, no text, no watermark.",
+      "aspect_ratio": "4:5",
+      "status": "READY_FOR_RENDER"
+    },
+    {
+      "post_id": "2026-12-26-04",
+      "trend_topic": "Agentic AI & Change Fitness",
+      "quote_text": "Automation now handles the sprint; your real edge is deciding which mountain deserves the climb.",
+      "emotional_tone": "Sharp ambition",
+      "typography_style": "Brutalist monospace",
+      "background_style": "Brutalist architectural grid over matte charcoal concrete",
+      "color_palette": {
+        "bg": "#141414",
+        "text": "#F5F5F0",
+        "accent": "#FF5A1F"
+      },
+      "visual_composition": "Asymmetric left-aligned Swiss magazine layout",
+      "music_track": "Time",
+      "music_artist": "Hans Zimmer",
+      "caption": "2026 turned AI from a novelty into silent infrastructure, making clear human direction rarer than speed. Drop one priority you are choosing deliberately in 2027.",
+      "hashtags": "#Leadership #FutureOfWork #SuccessMindset #AgenticAI #HumanJudgment #TechStrategy #ChangeFitness #BrutalistDesign #SwissTypography #ModernMinimal",
+      "image_prompt": "4:5 vertical Swiss brutalist editorial poster, matte charcoal concrete background #141414 overlaid with crisp razor-thin architectural grid lines and a single sharp signal-orange vertical accent bar #FF5A1F on the left margin. Asymmetric left-aligned brutalist monospace typography set in crisp off-white #F5F5F0 with generous right-hand negative space, reading \"Automation now handles the sprint; your real edge is deciding which mountain deserves the climb.\"",
+      "image_prompt_text_free": "4:5 vertical Swiss brutalist graphic background, matte dark charcoal concrete surface #141414 with subtle geometric architectural hairline grid lines, sharp minimal signal-orange vertical stripe accent #FF5A1F tucked along the left edge, expansive balanced negative space across the center and left columns ready for monospace typography overlay, high-contrast clean aesthetic, no text, no numbers, no watermark.",
+      "aspect_ratio": "4:5",
+      "status": "READY_FOR_RENDER"
+    },
+    {
+      "post_id": "2026-12-26-05",
+      "trend_topic": "Wearable Fatigue & Tech-Free Rest",
+      "quote_text": "A resting mind rarely needs another graph telling it how well it failed to relax.",
+      "emotional_tone": "Wry relief",
+      "typography_style": "Playful retro groovy display",
+      "background_style": "Glassmorphism card over pastel abstract 3D soft shapes",
+      "color_palette": {
+        "bg": "#F7EFE6",
+        "text": "#2D1E2F",
+        "accent": "#C85A82"
+      },
+      "visual_composition": "Floating translucent modal card centered over soft depth",
+      "music_track": "Put Your Records On",
+      "music_artist": "Corinne Bailey Rae",
+      "caption": "Between sleep scores and readiness rings, even rest turned into homework this year. Tag a friend who deserves an untracked Sunday.",
+      "hashtags": "#Wellness #MentalHealth #SelfCare #WearableFatigue #DigitalDetox #UnpluggedRest #MindfulTech #Glassmorphism #PastelAesthetic #CalmCreator",
+      "image_prompt": "9:16 vertical modern graphic artwork featuring soft tactile 3D abstract organic spheres and ribbons floating in warm cream #F7EFE6, dusty rose accent #C85A82, and lilac bokeh behind a centered frosted glassmorphism rounded card with subtle white rim lighting. Inside the translucent card, playful retro groovy display typography in deep plum #2D1E2F reads \"A resting mind rarely needs another graph telling it how well it failed to relax.\"",
+      "image_prompt_text_free": "9:16 vertical contemporary digital illustration, soft matte 3D abstract rounded spheres and gentle curved ribbons in warm cream #F7EFE6 and dusty rose #C85A82 behind a clean centered frosted translucent glassmorphism panel with subtle soft shadow and fine edge highlight, completely blank interior reserved for text overlay, calm airy studio lighting, no text, no icons, no watermark.",
+      "aspect_ratio": "9:16",
+      "status": "READY_FOR_RENDER"
+    },
+    {
+      "post_id": "2026-12-26-06",
+      "trend_topic": "Tactile Sensory Culture & Scent Layering",
+      "quote_text": "Screens flatten life into pixels; real culture still smells like rain, ink, cedar, and warm bread.",
+      "emotional_tone": "Sensory warmth",
+      "typography_style": "Expressive handwritten brush script",
+      "background_style": "Warm terracotta matte plaster with sunlit botanical shadow play",
+      "color_palette": {
+        "bg": "#6E2D1E",
+        "text": "#FFF4E6",
+        "accent": "#E8B87D"
+      },
+      "visual_composition": "Split-screen vertical frame with organic texture and quote panel",
+      "music_track": "Harvest Moon",
+      "music_artist": "Neil Young",
+      "caption": "From layered fragrances to analog hobbies, offline texture is quietly winning back our attention. What real-world scent instantly grounds you?",
+      "hashtags": "#Culture #Presence #DailyWisdom #SensoryLiving #FragranceCulture #TactileLife #OfflineJoy #TerracottaVibes #BotanicalShadows #WarmAesthetic",
+      "image_prompt": "4:5 vertical split-screen editorial artwork. Top 45% shows a close-up warm sunlit still life of amber glass fragrance vials, dried cedar sprig, and rough deckle-edge paper; bottom 55% is rich matte terracotta plaster #6E2D1E washed with dappled golden botanical leaf shadows #E8B87D. Centered inside the lower terracotta panel is expressive handwritten brush script typography in warm ivory #FFF4E6 reading \"Screens flatten life into pixels; real culture still smells like rain, ink, cedar, and warm bread.\"",
+      "image_prompt_text_free": "4:5 vertical split-screen editorial design. Upper 45% warm golden-hour still life of minimalist amber glass bottle, cedarwood branch, and textured handmade paper; lower 55% seamless deep matte terracotta plaster panel #6E2D1E touched by soft botanical leaf shadows and subtle golden light #E8B87D, completely clear clean surface in the lower section reserved for brush script text overlay, no text, no labels, no watermark.",
+      "aspect_ratio": "4:5",
+      "status": "READY_FOR_RENDER"
+    },
+    {
+      "post_id": "2026-12-26-07",
+      "trend_topic": "New Year Anchor Habits Over Resolutions",
+      "quote_text": "Skip the grand overhaul. Keep three quiet anchors and walk into January steady.",
+      "emotional_tone": "Calm clarity",
+      "typography_style": "Clean geometric grotesque",
+      "background_style": "Clean ivory archival cardstock with crisp hairline rule border",
+      "color_palette": {
+        "bg": "#F6F5F0",
+        "text": "#191919",
+        "accent": "#2E6F5E"
+      },
+      "visual_composition": "Centered negative space with ultra-thin rule dividers",
+      "music_track": "Avril 14th",
+      "music_artist": "Aphex Twin",
+      "caption": "December’s smartest reset swaps dramatic resolutions for two or three steady anchor habits that survive real life. Bookmark this before writing your 2027 list.",
+      "hashtags": "#Productivity #NewYearReset #IntentionalLiving #AnchorHabits #GentleSystems #HabitBuilding #FocusOverHustle #CleanTypography #ArchivalDesign #MinimalistQuotes",
+      "image_prompt": "9:16 vertical ultra-minimalist editorial quote card on matte archival ivory cardstock #F6F5F0 with delicate organic paper tooth, framed by an inset hairline border and two short horizontal divider rules in muted botanical green #2E6F5E. Vast serene negative space centers crisp clean geometric grotesque typography in rich charcoal ink #191919 reading \"Skip the grand overhaul. Keep three quiet anchors and walk into January steady.\"",
+      "image_prompt_text_free": "9:16 vertical ultra-minimalist stationery layout on tactile archival ivory cardstock #F6F5F0, delicate inset hairline frame and two tiny centered horizontal rule accents in muted evergreen #2E6F5E spaced vertically around an expansive untouched center negative space, soft diffused gallery lighting, zero clutter, ready for clean geometric grotesque text overlay, no text, no letters, no watermark.",
+      "aspect_ratio": "9:16",
+      "status": "READY_FOR_RENDER"
+    }
+  ]
+}
