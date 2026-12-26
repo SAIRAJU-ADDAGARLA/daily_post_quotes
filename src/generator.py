@@ -57,14 +57,36 @@ def generate_batch_with_gemini(
         recent_typography=recent_typography or [],
     )
 
-    response = client.models.generate_content(
-        model=settings.gemini_model,
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            tools=[types.Tool(google_search=types.GoogleSearch())],
-            temperature=0.8,
-        ),
-    )
+    candidate_models = [settings.gemini_model]
+    for fallback in ("gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash"):
+        if fallback not in candidate_models:
+            candidate_models.append(fallback)
+
+    response = None
+    last_error: Exception | None = None
+    for model_name in candidate_models:
+        try:
+            response = client.models.generate_content(
+                model=model_name,
+                contents=prompt,
+                config=types.GenerateContentConfig(
+                    tools=[types.Tool(google_search=types.GoogleSearch())],
+                    temperature=0.8,
+                ),
+            )
+            if model_name != settings.gemini_model:
+                print(f"Fell back to Gemini model: {model_name}")
+            break
+        except Exception as exc:
+            last_error = exc
+            msg = str(exc).lower()
+            if "not found" in msg or "404" in msg or "not supported" in msg or "deprecated" in msg:
+                print(f"Model {model_name} unavailable ({exc}); trying fallback...")
+                continue
+            raise
+
+    if response is None:
+        raise RuntimeError(f"All Gemini models failed. Last error: {last_error}")
 
     raw_text = response.text or ""
     if not raw_text.strip():

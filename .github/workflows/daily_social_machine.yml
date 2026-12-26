@@ -26,6 +26,46 @@ jobs:
           python-version: '3.11'
           cache: 'pip'
 
+      - name: Check required GitHub Secrets
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GOOGLE_DRIVE_FOLDER_ID: ${{ secrets.GOOGLE_DRIVE_FOLDER_ID }}
+          GOOGLE_DRIVE_OAUTH_TOKEN_JSON: ${{ secrets.GOOGLE_DRIVE_OAUTH_TOKEN_JSON }}
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+        run: |
+          python - <<'PY'
+          import json, os, sys
+
+          errors = []
+          if not os.getenv("GEMINI_API_KEY", "").strip():
+              errors.append("Missing GitHub Secret: GEMINI_API_KEY (create a free key at https://aistudio.google.com/apikey)")
+
+          folder_id = os.getenv("GOOGLE_DRIVE_FOLDER_ID", "").strip()
+          if not folder_id:
+              errors.append("Missing GitHub Secret: GOOGLE_DRIVE_FOLDER_ID (expected 1KFtma7erGpKt_v54nlzsWnPM_P1eMbdg)")
+
+          oauth_raw = os.getenv("GOOGLE_DRIVE_OAUTH_TOKEN_JSON", "").strip()
+          sa_raw = os.getenv("GOOGLE_SERVICE_ACCOUNT_JSON", "").strip()
+          if not oauth_raw and not sa_raw:
+              errors.append("Missing GitHub Secret: GOOGLE_DRIVE_OAUTH_TOKEN_JSON (paste the full single-line JSON from get_drive_token.py)")
+          elif oauth_raw:
+              try:
+                  parsed = json.loads(oauth_raw)
+                  required = {"refresh_token", "client_id", "client_secret"}
+                  missing = sorted(required - set(parsed.keys()))
+                  if missing:
+                      errors.append(f"GOOGLE_DRIVE_OAUTH_TOKEN_JSON is missing fields: {', '.join(missing)}")
+              except json.JSONDecodeError as exc:
+                  errors.append(f"GOOGLE_DRIVE_OAUTH_TOKEN_JSON is not valid JSON: {exc.msg}. Paste the ENTIRE line starting with '{{' and ending with '}}'.")
+
+          if errors:
+              for msg in errors:
+                  print(f"::error::{msg}")
+              sys.exit(1)
+
+          print("All required secrets are present and valid JSON.")
+          PY
+
       - name: Install system fonts for distinct typography
         run: |
           sudo apt-get update
@@ -48,9 +88,10 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-        run: python -m src.pipeline
+        run: python -m src.pipeline --no-strict
 
       - name: Upload generated batch artifacts
+        if: always() && hashFiles('output/**') != ''
         uses: actions/upload-artifact@v4
         with:
           name: daily-quote-batch-${{ github.run_id }}

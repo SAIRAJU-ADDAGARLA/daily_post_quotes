@@ -2,6 +2,8 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
+import sys
 from pathlib import Path
 
 from .cloud_sync import (
@@ -30,7 +32,31 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
+def _emit_error(message: str) -> None:
+    if os.getenv("GITHUB_ACTIONS") == "true":
+        clean = message.replace("\n", " | ")
+        print(f"::error::{clean}", file=sys.stderr)
+    else:
+        print(f"ERROR: {message}", file=sys.stderr)
+
+
+def _emit_warning(message: str) -> None:
+    if os.getenv("GITHUB_ACTIONS") == "true":
+        clean = message.replace("\n", " | ")
+        print(f"::warning::{clean}")
+    else:
+        print(f"WARNING: {message}")
+
+
 def main() -> int:
+    try:
+        return _run_pipeline()
+    except Exception as exc:
+        _emit_error(f"{type(exc).__name__}: {exc}")
+        return 1
+
+
+def _run_pipeline() -> int:
     args = parse_args()
     settings = load_settings(batch_count=args.batch_count, output_dir=args.output_dir)
 
@@ -43,7 +69,10 @@ def main() -> int:
         recent_topics: list[str] = []
         recent_typography: list[str] = []
         if not args.skip_cloud:
-            recent_topics, recent_typography = fetch_recent_exclusions(settings)
+            try:
+                recent_topics, recent_typography = fetch_recent_exclusions(settings)
+            except Exception as exc:
+                _emit_warning(f"Could not read 3-day deduplication history: {type(exc).__name__}: {exc}")
         payload = generate_batch_with_gemini(
             settings=settings,
             run_date=run_date,
@@ -53,9 +82,8 @@ def main() -> int:
 
     issues = validate_batch(payload, strict=not args.no_strict)
     if issues:
-        print("Validation warnings:")
         for issue in issues:
-            print(f"  - {issue}")
+            _emit_warning(f"Validation: {issue}")
 
     run_dir = settings.output_dir / run_date
     run_dir.mkdir(parents=True, exist_ok=True)
