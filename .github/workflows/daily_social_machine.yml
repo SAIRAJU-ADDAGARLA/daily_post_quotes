@@ -1,9 +1,9 @@
 name: Daily Social Machine
 
 on:
-  schedule:
-    # Runs automatically every day at 2:00 AM UTC (7:30 AM IST) — works 24/7 with PC off
-    - cron: '0 2 * * *'
+  # Daily schedule paused — re-enable the lines below to resume automatic runs
+  # schedule:
+  #   - cron: '0 2 * * *'
   workflow_dispatch:
     inputs:
       batch_count:
